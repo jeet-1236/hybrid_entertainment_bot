@@ -1,0 +1,67 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===== Virtual Environment =====
+venv/
+.venv/
+.conda/
+
+# ===== Environment Variables & Secrets =====
+.env
+*.env
+!requirements*.txt
+
+# ===== Jupyter Notebooks (old scratch work) =====
+.ipynb_checkpoints/
+*.ipynb
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== Large Data Files (too big for GitHub) =====
+*.csv
+*.parquet
+*.npy
+*.memmap
+*.dat
+*.index
+*.db
+*.sqlite3
+*.zip
+
+# ===== Data & embedding directories =====
+data/
+embeddings/
+new_embeddings/
+tv_recommendation_data/
+
+# ===== Old / unused source code (pre-2026 legacy) =====
+src/
+movies_bot/
+cli.py
+untitled.py
+__init__.py
+embed_core_movies.py
+generate_movie_embeddings.py
+movie_reommnedation.py
+app.py
+
+# ===== Cache & Logs =====
+logs/
+*.log
+tmdb_cache.json
+
+# ===== OS files =====
+Thumbs.db
+.DS_Store
+
+# ===== Gemini agent =====
+.gemini/

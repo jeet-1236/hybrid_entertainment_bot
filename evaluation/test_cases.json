@@ -1,0 +1,419 @@
+{
+  "version": "1.0",
+  "description": "Benchmark test queries for recommendation system evaluation",
+  "test_cases": [
+    {
+      "id": "search_001",
+      "query": "Best Bollywood thriller movies",
+      "expected_intent": "search",
+      "expected_genres": ["thriller"],
+      "expected_language": "hindi",
+      "expected_media_type": "movie",
+      "relevant_titles": ["Andhadhun", "Tumbbad", "Drishyam", "Kahaani", "A Wednesday"],
+      "min_results": 3
+    },
+    {
+      "id": "search_002",
+      "query": "Telugu action movies 2024",
+      "expected_intent": "search",
+      "expected_genres": ["action"],
+      "expected_language": "telugu",
+      "expected_media_type": "movie",
+      "relevant_titles": ["Pushpa", "RRR", "KGF", "Salaar"],
+      "min_results": 3
+    },
+    {
+      "id": "search_003",
+      "query": "Korean drama TV series",
+      "expected_intent": "search",
+      "expected_genres": ["drama"],
+      "expected_language": "korean",
+      "expected_media_type": "tv",
+      "relevant_titles": ["Squid Game", "Crash Landing on You", "Vincenzo"],
+      "min_results": 3
+    },
+    {
+      "id": "search_004",
+      "query": "Hollywood sci-fi movies",
+      "expected_intent": "search",
+      "expected_genres": ["sci-fi", "science fiction"],
+      "expected_language": "english",
+      "expected_media_type": "movie",
+      "relevant_titles": ["Interstellar", "Dune", "Inception", "The Matrix"],
+      "min_results": 3
+    },
+    {
+      "id": "search_005",
+      "query": "Tamil horror movies",
+      "expected_intent": "search",
+      "expected_genres": ["horror"],
+      "expected_language": "tamil",
+      "expected_media_type": "movie",
+      "relevant_titles": ["Pizza", "Aranmanai", "Kanchana"],
+      "min_results": 2
+    },
+    {
+      "id": "search_006",
+      "query": "Best comedy shows on Netflix",
+      "expected_intent": "search",
+      "expected_genres": ["comedy"],
+      "expected_media_type": "tv",
+      "relevant_titles": ["Brooklyn Nine-Nine", "The Office", "Friends"],
+      "min_results": 3
+    },
+    {
+      "id": "search_007",
+      "query": "Animated movies for kids",
+      "expected_intent": "search",
+      "expected_genres": ["animation"],
+      "expected_media_type": "movie",
+      "relevant_titles": ["Coco", "Frozen", "Toy Story", "Moana"],
+      "min_results": 3
+    },
+    {
+      "id": "search_008",
+      "query": "Documentary about nature",
+      "expected_intent": "search",
+      "expected_genres": ["documentary"],
+      "expected_media_type": "movie",
+      "relevant_titles": ["Planet Earth", "Our Planet", "Blue Planet"],
+      "min_results": 2
+    },
+    {
+      "id": "search_009",
+      "query": "Marvel superhero movies",
+      "expected_intent": "search",
+      "expected_genres": ["action", "adventure"],
+      "expected_media_type": "movie",
+      "relevant_titles": ["Avengers", "Spider-Man", "Black Panther", "Iron Man"],
+      "min_results": 3
+    },
+    {
+      "id": "search_010",
+      "query": "Romantic Hindi movies",
+      "expected_intent": "search",
+      "expected_genres": ["romance"],
+      "expected_language": "hindi",
+      "expected_media_type": "movie",
+      "relevant_titles": ["Dilwale Dulhania Le Jayenge", "Jab We Met", "Yeh Jawaani Hai Deewani"],
+      "min_results": 3
+    },
+    {
+      "id": "mood_001",
+      "query": "I am feeling sad today",
+      "expected_intent": "mood",
+      "expected_mood": "sad",
+      "min_results": 3
+    },
+    {
+      "id": "mood_002",
+      "query": "Something happy and cheerful",
+      "expected_intent": "mood",
+      "expected_mood": "happy",
+      "min_results": 3
+    },
+    {
+      "id": "mood_003",
+      "query": "I'm in a romantic mood",
+      "expected_intent": "mood",
+      "expected_mood": "romantic",
+      "min_results": 3
+    },
+    {
+      "id": "mood_004",
+      "query": "Something relaxing and calm",
+      "expected_intent": "mood",
+      "expected_mood": "relaxing",
+      "min_results": 3
+    },
+    {
+      "id": "mood_005",
+      "query": "I want something scary and creepy",
+      "expected_intent": "mood",
+      "expected_mood": "scary",
+      "min_results": 3
+    },
+    {
+      "id": "mood_006",
+      "query": "Give me thrilling and intense stuff",
+      "expected_intent": "mood",
+      "expected_mood": "action",
+      "min_results": 3
+    },
+    {
+      "id": "mood_007",
+      "query": "Something fun and light",
+      "expected_intent": "mood",
+      "expected_mood": "happy",
+      "min_results": 3
+    },
+    {
+      "id": "mood_008",
+      "query": "I need motivation and inspiration",
+      "expected_intent": "mood",
+      "expected_mood": "inspirational",
+      "min_results": 2
+    },
+    {
+      "id": "chat_001",
+      "query": "Hello!",
+      "expected_intent": "chat",
+      "min_results": 0
+    },
+    {
+      "id": "chat_002",
+      "query": "Hi, how are you?",
+      "expected_intent": "chat",
+      "min_results": 0
+    },
+    {
+      "id": "chat_003",
+      "query": "Thanks for the help!",
+      "expected_intent": "chat",
+      "min_results": 0
+    },
+    {
+      "id": "chat_004",
+      "query": "Namaste",
+      "expected_intent": "chat",
+      "min_results": 0
+    },
+    {
+      "id": "chat_005",
+      "query": "Goodbye",
+      "expected_intent": "chat",
+      "min_results": 0
+    },
+    {
+      "id": "search_011",
+      "query": "Suggest me a Malayalam movie",
+      "expected_intent": "search",
+      "expected_language": "malayalam",
+      "expected_media_type": "movie",
+      "relevant_titles": ["Drishyam", "Premam", "Lucifer"],
+      "min_results": 2
+    },
+    {
+      "id": "search_012",
+      "query": "Best anime series",
+      "expected_intent": "search",
+      "expected_genres": ["anime", "animation"],
+      "expected_media_type": "tv",
+      "relevant_titles": ["Attack on Titan", "Naruto", "One Piece", "Death Note"],
+      "min_results": 2
+    },
+    {
+      "id": "search_013",
+      "query": "Kannada comedy movies",
+      "expected_intent": "search",
+      "expected_genres": ["comedy"],
+      "expected_language": "kannada",
+      "expected_media_type": "movie",
+      "relevant_titles": [],
+      "min_results": 1
+    },
+    {
+      "id": "search_014",
+      "query": "Bengali art films",
+      "expected_intent": "search",
+      "expected_language": "bengali",
+      "expected_media_type": "movie",
+      "relevant_titles": [],
+      "min_results": 1
+    },
+    {
+      "id": "search_015",
+      "query": "Christopher Nolan movies",
+      "expected_intent": "search",
+      "expected_media_type": "movie",
+      "relevant_titles": ["Inception", "Interstellar", "Tenet", "The Dark Knight", "Oppenheimer"],
+      "min_results": 3
+    },
+    {
+      "id": "search_016",
+      "query": "Crime thriller web series",
+      "expected_intent": "search",
+      "expected_genres": ["crime", "thriller"],
+      "expected_media_type": "tv",
+      "relevant_titles": ["Sacred Games", "Mirzapur", "Breaking Bad", "Narcos"],
+      "min_results": 3
+    },
+    {
+      "id": "search_017",
+      "query": "War movies based on true events",
+      "expected_intent": "search",
+      "expected_genres": ["war"],
+      "expected_media_type": "movie",
+      "relevant_titles": ["Saving Private Ryan", "Dunkirk", "1917"],
+      "min_results": 2
+    },
+    {
+      "id": "search_018",
+      "query": "Marathi award winning films",
+      "expected_intent": "search",
+      "expected_language": "marathi",
+      "expected_media_type": "movie",
+      "relevant_titles": ["Court", "Sairat"],
+      "min_results": 1
+    },
+    {
+      "id": "search_019",
+      "query": "Latest 2025 blockbuster movies",
+      "expected_intent": "search",
+      "expected_media_type": "movie",
+      "relevant_titles": [],
+      "min_results": 3
+    },
+    {
+      "id": "search_020",
+      "query": "Punjabi comedy movies",
+      "expected_intent": "search",
+      "expected_genres": ["comedy"],
+      "expected_language": "punjabi",
+      "expected_media_type": "movie",
+      "relevant_titles": [],
+      "min_results": 1
+    },
+    {
+      "id": "search_021",
+      "query": "Japanese anime movies",
+      "expected_intent": "search",
+      "expected_language": "japanese",
+      "expected_media_type": "movie",
+      "relevant_titles": ["Spirited Away", "Your Name", "Princess Mononoke"],
+      "min_results": 2
+    },
+    {
+      "id": "search_022",
+      "query": "Musical movies with great songs",
+      "expected_intent": "search",
+      "expected_genres": ["music", "musical"],
+      "expected_media_type": "movie",
+      "relevant_titles": ["La La Land", "The Greatest Showman", "Bohemian Rhapsody"],
+      "min_results": 2
+    },
+    {
+      "id": "search_023",
+      "query": "Mystery thriller shows",
+      "expected_intent": "search",
+      "expected_genres": ["mystery", "thriller"],
+      "expected_media_type": "tv",
+      "relevant_titles": ["Stranger Things", "Dark", "True Detective"],
+      "min_results": 2
+    },
+    {
+      "id": "search_024",
+      "query": "Sports biography movies",
+      "expected_intent": "search",
+      "expected_genres": ["biography", "sport"],
+      "expected_media_type": "movie",
+      "relevant_titles": ["Dangal", "Bhaag Milkha Bhaag", "MS Dhoni"],
+      "min_results": 2
+    },
+    {
+      "id": "search_025",
+      "query": "Good family movies to watch with parents",
+      "expected_intent": "search",
+      "expected_genres": ["family"],
+      "expected_media_type": "movie",
+      "relevant_titles": [],
+      "min_results": 3
+    },
+    {
+      "id": "search_026",
+      "query": "Hindi songs for road trip",
+      "expected_intent": "search",
+      "expected_media_type": "music",
+      "expected_language": "hindi",
+      "relevant_titles": [],
+      "min_results": 1
+    },
+    {
+      "id": "search_027",
+      "query": "Top rated movies of all time",
+      "expected_intent": "search",
+      "expected_media_type": "movie",
+      "relevant_titles": ["The Shawshank Redemption", "The Godfather", "The Dark Knight"],
+      "min_results": 3
+    },
+    {
+      "id": "mood_009",
+      "query": "I'm bored, suggest something exciting",
+      "expected_intent": "mood",
+      "expected_mood": "action",
+      "min_results": 3
+    },
+    {
+      "id": "mood_010",
+      "query": "Feeling nostalgic, old classics please",
+      "expected_intent": "search",
+      "min_results": 2
+    },
+    {
+      "id": "search_028",
+      "query": "Shah Rukh Khan movies",
+      "expected_intent": "search",
+      "expected_media_type": "movie",
+      "expected_language": "hindi",
+      "relevant_titles": ["Dilwale Dulhania Le Jayenge", "Chak De India", "Swades", "Jawan", "Pathaan"],
+      "min_results": 3
+    },
+    {
+      "id": "search_029",
+      "query": "South Indian action movies dubbed in Hindi",
+      "expected_intent": "search",
+      "expected_genres": ["action"],
+      "expected_media_type": "movie",
+      "relevant_titles": ["Pushpa", "RRR", "KGF", "Bahubali"],
+      "min_results": 3
+    },
+    {
+      "id": "search_030",
+      "query": "Psychological thriller movies",
+      "expected_intent": "search",
+      "expected_genres": ["thriller"],
+      "expected_media_type": "movie",
+      "relevant_titles": ["Shutter Island", "Gone Girl", "Black Swan", "Andhadhun"],
+      "min_results": 3
+    },
+    {
+      "id": "explain_001",
+      "query": "Why did you recommend that?",
+      "expected_intent": "explain",
+      "min_results": 0
+    },
+    {
+      "id": "explain_002",
+      "query": "Tell me more about the first one",
+      "expected_intent": "follow_up",
+      "min_results": 0
+    },
+    {
+      "id": "search_031",
+      "query": "Zombie apocalypse movies",
+      "expected_intent": "search",
+      "expected_genres": ["horror"],
+      "expected_media_type": "movie",
+      "relevant_titles": ["Train to Busan", "World War Z", "28 Days Later"],
+      "min_results": 2
+    },
+    {
+      "id": "search_032",
+      "query": "Gujarati movies",
+      "expected_intent": "search",
+      "expected_language": "gujarati",
+      "expected_media_type": "movie",
+      "relevant_titles": [],
+      "min_results": 1
+    },
+    {
+      "id": "search_033",
+      "query": "Popular K-drama romance series",
+      "expected_intent": "search",
+      "expected_genres": ["romance", "k-drama"],
+      "expected_media_type": "tv",
+      "relevant_titles": ["Crash Landing on You", "Goblin", "What's Wrong with Secretary Kim"],
+      "min_results": 2
+    }
+  ]
+}
